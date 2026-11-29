@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: knight-glory
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: python render_start.py
+    healthCheckPath: /api/ping
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      - key: DATA_DIR
+        value: /tmp/knight-glory-data
+      - key: ADMIN_PASSWORD
+        sync: false

@@ -1,0 +1,38 @@
+{
+  "knight@admin.com": {
+    "password": "5ae2867aa743af3707929cf2925d5ad50a91e08df3bcaf44ea2bc8a257f61e35",
+    "is_admin": true,
+    "credits": 9999999991,
+    "guilds": [
+      {
+        "guild_id": "3069504379",
+        "clan_id": "3069504379",
+        "count": 4,
+        "region": "BD",
+        "at": 1795946370.5107665
+      },
+      {
+        "guild_id": "3069504379",
+        "clan_id": "3069504379",
+        "count": 4,
+        "region": "BD",
+        "at": 1795960172.019006
+      },
+      {
+        "guild_id": "3069504379",
+        "clan_id": "3069504379",
+        "count": 4,
+        "region": "BD",
+        "at": 1795960816.1845965
+      }
+    ],
+    "created": 1795942738.0287213
+  },
+  "admin": {
+    "password": "5ae2867aa743af3707929cf2925d5ad50a91e08df3bcaf44ea2bc8a257f61e35",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1795960156.9857037
+  }
+}
